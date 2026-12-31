@@ -1,0 +1,14 @@
+{
+  "class_names": [
+    "BDC-BDR",
+    "Caries",
+    "Fractured Teeth",
+    "Healthy Teeth",
+    "Impacted teeth",
+    "Infection"
+  ],
+  "img_size": [
+    128,
+    128
+  ]
+}
